@@ -1,0 +1,54 @@
+:root {
+  /* Colors */
+  --color-bg-primary: #0A1628;
+  --color-bg-secondary: #111D33;
+  --color-bg-card: rgba(30, 41, 66, 0.7);
+  --color-bg-glass: rgba(30, 64, 175, 0.08);
+  --color-border-glass: rgba(255, 255, 255, 0.08);
+  --color-accent: #1E40AF;
+  --color-accent-light: #3B82F6;
+  --color-gold: #F59E0B;
+  --color-gold-light: #FBBF24;
+  --color-text-primary: #F8FAFC;
+  --color-text-secondary: #94A3B8;
+  --color-text-muted: #64748B;
+  --color-success: #10B981;
+  --color-danger: #EF4444;
+  --color-gradient-start: #1E40AF;
+  --color-gradient-end: #7C3AED;
+
+  /* Typography */
+  --font-body: 'Inter', -apple-system, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+
+  /* Border Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
+  --shadow-lg: 0 8px 30px rgba(0,0,0,0.5);
+  --shadow-glow: 0 0 20px rgba(30,64,175,0.3);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  /* Container */
+  --container-max: 1200px;
+  --header-height: 72px;
+}
